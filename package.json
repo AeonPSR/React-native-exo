@@ -1,0 +1,38 @@
+{
+  "name": "mtg-deck-manager",
+  "version": "1.0.0",
+  "description": "Application mobile de gestion de decks MTG",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AeonPSR/React-native-exo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AeonPSR/React-native-exo/issues"
+  },
+  "homepage": "https://github.com/AeonPSR/React-native-exo#readme",
+  "dependencies": {
+    "@expo/metro-runtime": "^6.1.2",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-navigation/native": "^7.1.28",
+    "@react-navigation/native-stack": "^7.11.0",
+    "expo": "^54.0.32",
+    "expo-status-bar": "^3.0.9",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-native": "^0.83.1",
+    "react-native-safe-area-context": "^5.6.2",
+    "react-native-screens": "^4.20.0",
+    "react-native-web": "^0.21.2"
+  }
+}
